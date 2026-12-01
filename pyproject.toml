@@ -20,9 +20,9 @@ classifiers = [
   "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 dependencies = [
-  "openai==3.42.1",
+  "openai==3.60.0",
   "rich==15.0.0",
-  "typer==0.27.3",
+  "typer==0.29.3",
 ]
 
 [project.optional-dependencies]
@@ -40,7 +40,7 @@ Changelog = "https://github.com/diegoperezg7/memarena/blob/main/CHANGELOG.md"
 memarena = "memarena.cli:main"
 
 [dependency-groups]
-dev = ["pytest==9.2.0", "ruff==0.17.3"]
+dev = ["pytest==9.2.0", "ruff==0.17.6"]
 
 [build-system]
 requires = ["hatchling==1.33.0"]
