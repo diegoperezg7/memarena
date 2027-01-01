@@ -20,13 +20,13 @@ classifiers = [
   "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 dependencies = [
-  "openai==3.42.1",
+  "openai==3.76.1",
   "rich==15.0.0",
-  "typer==0.27.3",
+  "typer==0.30.3",
 ]
 
 [project.optional-dependencies]
-mem0 = ["mem0ai==2.2.1", "ollama==0.6.3"]
+mem0 = ["mem0ai==2.2.1", "ollama==0.6.5"]
 letta = ["letta-client==1.12.1"]
 supermemory = ["supermemory==5.0.1"]
 
@@ -40,7 +40,7 @@ Changelog = "https://github.com/diegoperezg7/memarena/blob/main/CHANGELOG.md"
 memarena = "memarena.cli:main"
 
 [dependency-groups]
-dev = ["pytest==9.2.0", "ruff==0.17.3"]
+dev = ["pytest==9.2.0", "ruff==0.17.8"]
 
 [build-system]
 requires = ["hatchling==1.33.0"]
